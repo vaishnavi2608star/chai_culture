@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chai Culture | Coming Soon</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <div class="logo-circle">☕</div>
+        <span>Chai Culture</span>
+      </div>
+
+      <!-- TAGLINE -->
+      <h1>Brew the Royal Tradition</h1>
+
+      <!-- DESCRIPTION -->
+      <p class="description">
+        Chai Culture is a premium instant chai brand inspired by royal Indian households.
+        Rooted in heritage, authenticity, and timeless flavors — crafted for the modern world.
+      </p>
+
+      <!-- LAUNCH TEXT -->
+      <div class="launch">Launching Soon</div>
+
+      <!-- EMAIL SIGNUP -->
+      <form class="signup" id="signupForm">
+        <input type="email" id="email" placeholder="Enter your email" required />
+        <button type="submit">Notify Me</button>
+      </form>
+
+      <!-- SUCCESS MESSAGE -->
+      <p class="success-message" id="successMessage">
+        Thank you! We’ll notify you when we launch ☕
+      </p>
+
+      <!-- SOCIAL ICONS -->
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+      </div>
+
+    </section>
+  </main>
+
+ 
+  <script>
+    const form = document.getElementById("signupForm");
+    const successMsg = document.getElementById("successMessage");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      successMsg.style.display = "block";
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

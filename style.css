@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #2a1b12, #6b4a2b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f4efe6;
+}
+
+.container {
+  padding: 1.5rem;
+}
+
+.card {
+  max-width: 420px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #d4af37;
+  margin-bottom: 1.2rem;
+}
+
+.logo-circle {
+  width: 42px;
+  height: 42px;
+  background: #d4af37;
+  color: #2a1b12;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: #f1eadf;
+}
+
+.launch {
+  letter-spacing: 1px;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+
+.signup {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.signup input {
+  flex: 1;
+  padding: 0.6rem 0.7rem;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.signup button {
+  background: #d4af37;
+  color: #2a1b12;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signup button:hover {
+  background: #c7a232;
+}
+
+.socials a {
+  margin: 0 10px;
+  color: #f4efe6;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.socials a:hover {
+  color: #d4af37;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .signup {
+    flex-direction: column;
+  }
+}
+/* ===== Animations ===== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeUp 1s ease forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Logo subtle glow */
+.logo-circle {
+  transition: box-shadow 0.3s ease;
+}
+
+.logo-circle:hover {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.7);
+}
+
+/* Button interaction */
+.signup button {
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.signup button:hover {
+  transform: translateY(-2px);
+}
+
+.success-message {
+  display: none;
+  margin-top: 1rem;
+  color: #d4af37;
+  font-size: 0.9rem;
+  animation: fadeUp 0.6s ease;
+}
